@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS"
+     xmlns:xs="http://www.w3.org/2001/XMLSchema"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <info>
+    <title>EU Facade Early-Stage Metadata Readiness (IDS 1.0)</title>
+    <copyright>Copyright (c) 2026 Tabernair UG (haftungsbeschraenkt) - MIT License</copyright>
+    <version>1.0</version>
+    <description>Checks presence of fire-class, U-value, material, and EPD environmental indicator metadata on exterior facade elements.</description>
+    <date>2026-12-21</date>
+    <purpose>Early-stage OpenBIM metadata presence screening (not a code compliance proof).</purpose>
+  </info>
+  <specifications>
+    <specification name="Exterior Wall Fire Rating, U-Value, and Material" ifcVersion="IFC4X3_ADD2 IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCWALL</simpleValue>
+          </name>
+        </entity>
+        <property dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>Pset_WallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>IsExternal</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>true</simpleValue>
+          </value>
+        </property>
+      </applicability>
+      <requirements>
+        <property cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_WallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>FireRating</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_WallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>ThermalTransmittance</simpleValue>
+          </baseName>
+        </property>
+        <material cardinality="required" />
+      </requirements>
+    </specification>
+    <specification name="Exterior Wall EPD Indicator Presence" ifcVersion="IFC4X3_ADD2 IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCWALL</simpleValue>
+          </name>
+        </entity>
+        <property dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>Pset_WallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>IsExternal</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>true</simpleValue>
+          </value>
+        </property>
+      </applicability>
+      <requirements>
+        <property cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_EnvironmentalImpactIndicators</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>GlobalWarmingPotential</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Facade Element Fire Rating and U-Value (IfcCurtainWall)" ifcVersion="IFC4X3_ADD2 IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCCURTAINWALL</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_CurtainWallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>FireRating</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_CurtainWallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>ThermalTransmittance</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

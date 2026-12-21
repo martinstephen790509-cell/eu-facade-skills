@@ -1,0 +1,19 @@
+[project]
+name = "eu-facade-skills"
+version = "0.1.0"
+description = "Public-standards-only OpenBIM and European facade screening skills (IFC 4.3, IDS 1.0, BCF 2.1, German/EU statutory checklists, Eurocode equations)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "ifcopenshell>=0.8.0",
+    "ifctester>=0.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

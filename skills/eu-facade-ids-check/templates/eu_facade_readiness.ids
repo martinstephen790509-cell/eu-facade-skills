@@ -9,7 +9,7 @@
     <version>1.0</version>
     <description>Checks presence of fire-class, U-value, material, and EPD environmental indicator metadata on exterior facade elements.</description>
     <date>2026-12-21</date>
-    <purpose>Early-stage OpenBIM metadata presence screening (not a code compliance proof).</purpose>
+    <purpose>Early-stage buildingSMART metadata presence screening (not a code compliance proof).</purpose>
   </info>
   <specifications>
     <specification name="Exterior Wall Fire Rating, U-Value, and Material" ifcVersion="IFC4X3_ADD2 IFC4">

@@ -1,7 +1,7 @@
 [project]
 name = "eu-facade-skills"
 version = "0.1.0"
-description = "Public-standards-only OpenBIM and European facade screening skills (IFC 4.3, IDS 1.0, BCF 2.1, German/EU statutory checklists, Eurocode equations)"
+description = "Public-standards-only buildingSMART and European facade screening skills (IFC 4.3, IDS 1.0, BCF 2.1, German/EU statutory checklists, Eurocode equations)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

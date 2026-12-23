@@ -48,7 +48,7 @@ ENCODED_RULES = [
   },
   {
     "id": "BANNED_UPPER_VHF",
-    "desc": "Uppercase ventilated rainscreen acronym (must be lowercase vhF)",
+    "desc": "Uppercase ventilated rainscreen acronym (must be the lowercase form)",
     "pattern": "XGJWSEZcYg==",
     "flags": ""
   },
@@ -132,7 +132,7 @@ ENCODED_RULES = [
   },
   {
     "id": "BANNED_IP_03",
-    "desc": "Blunt prototype phrase",
+    "desc": "Blunt pre-build phrase",
     "pattern": "Tm8gcHJvdG90eXBlIHlldCBhbmQgbm8gdGVzdCByZXN1bHRz",
     "flags": "I"
   },

@@ -6,7 +6,7 @@
 """Clean-room, zero-dependency buildingSMART BCF 2.1 (.bcf) archive exporter.
 
 Converts a JSON list of facade screening findings into a standard .bcf ZIP container
-compatible with Revit, ArchiCAD, and Solibri. Uses Python stdlib only.
+readable by Revit, ArchiCAD, and Solibri. Uses Python stdlib only.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 NOTICE = (
-    "Informational OpenBIM BCF 2.1 export under MIT License (AS IS, no warranty). "
+    "Informational buildingSMART BCF 2.1 export under MIT License (AS IS, no warranty). "
     "Not a Pruefzeugnis or design sign-off (Art. 61 BayBO; section 145 BGB)."
 )
 

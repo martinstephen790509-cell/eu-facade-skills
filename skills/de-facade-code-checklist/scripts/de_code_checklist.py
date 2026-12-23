@@ -99,20 +99,20 @@ def build_facade_checklist(
             "basis": "MBO section 28 Abs. 3 / BayBO Art. 26 Abs. 3",
             "status_note": (
                 "Heightened exterior wall surface and cladding fire requirements apply in GK 4, GK 5, and Hochhaus; "
-                "verify non-combustible cladding/sub-structure requirements and cavity fire-stop triggers with the "
+                "verify non-combustible cladding/sub-structure requirements and ventilated air gap fire-stop triggers with the "
                 "project's Brandschutzplaner."
                 if high_fire_tier
                 else "Standard GK 1-3 exterior wall requirements; verify local boundary distances and state LBO."
             ),
         },
         {
-            "item": "Ventilated rainscreen (vhF) technical rule pointer",
+            "item": "Ventilated rainscreen technical rule pointer",
             "basis": "MVV TB reference to DIN 18516-1 (consult licensed standard copy)",
             "status_note": (
-                "Verify cavity fire-barrier spacing, sub-frame thermal expansion, and anchor verification "
+                "Verify ventilated air gap fire-barrier spacing, sub-frame thermal expansion, and anchor verification "
                 "against the practitioner's licensed copy of DIN 18516-1 and current MVV TB."
                 if ventilated_rainscreen
-                else "Not flagged as a ventilated rainscreen (vhF) assembly."
+                else "Not flagged as a ventilated rainscreen assembly."
             ),
         },
         {
@@ -170,7 +170,7 @@ def main() -> int:
     parser.add_argument("--freestanding", action="store_true", help="Building is freestanding (freistehend)")
     parser.add_argument("--state", default="BY", help="German federal state code (e.g. BY, BW, BE, NW, HH)")
     parser.add_argument("--no-bipv", action="store_true", help="Exclude BIPV permitting notes")
-    parser.add_argument("--no-vhf", action="store_true", help="Exclude ventilated rainscreen (vhF) notes")
+    parser.add_argument("--no-vhf", action="store_true", help="Exclude ventilated rainscreen notes")
     parser.add_argument("--out", help="Optional path to output JSON file")
     args = parser.parse_args()
 

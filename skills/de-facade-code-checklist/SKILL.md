@@ -18,4 +18,4 @@ uv run skills/de-facade-code-checklist/scripts/de_code_checklist.py \
 ```
 
 ## Boundary & Project-Specific Review
-Purely public statutory reference triage; zero DIN Media tables are copied. Does not constitute legal advice or a *Brandschutznachweis* (`Art. 61 BayBO`). For project-specific early dossiers, see Tabernair UG's fixed-fee EUR 1,950 (net) 5-Day Independent Facade Pre-Screen: https://tabernair.com/services (synthetic Munich GK 5 sample dossier: https://framerusercontent.com/assets/F3aBQbcah42z5fdwzAqD8uKlv0.pdf).
+Purely public statutory reference triage; zero DIN Media tables are copied. Does not constitute legal advice or a *Brandschutznachweis* (`Art. 61 BayBO`). For project-specific early dossiers, Tabernair UG (haftungsbeschränkt) offers Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via https://cal.com/martinstephen79/30min (service overview: https://www.tabernair.com/services).

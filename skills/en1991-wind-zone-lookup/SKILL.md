@@ -20,4 +20,4 @@ uv run skills/en1991-wind-zone-lookup/scripts/wind_pressure_screen.py \
 ```
 
 ## Boundary & Project-Specific Review
-Screening equation helper only; excludes site-specific orography, local turbulence, and formal structural proof (`Standsicherheitsnachweis`, `Art. 61 BayBO`). For project-specific early dossiers, see Tabernair UG's fixed-fee EUR 1,950 (net) 5-Day Independent Facade Pre-Screen: https://tabernair.com/services (synthetic Munich GK 5 sample dossier: https://framerusercontent.com/assets/F3aBQbcah42z5fdwzAqD8uKlv0.pdf).
+Screening equation helper only; excludes site-specific orography, local turbulence, and formal structural proof (`Standsicherheitsnachweis`, `Art. 61 BayBO`). For project-specific early dossiers, Tabernair UG (haftungsbeschränkt) offers Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via https://cal.com/martinstephen79/30min (service overview: https://www.tabernair.com/services).

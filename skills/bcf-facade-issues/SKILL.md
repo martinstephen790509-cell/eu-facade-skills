@@ -31,4 +31,4 @@ uv run skills/bcf-facade-issues/scripts/bcf_export.py \
 ```
 
 ## Boundary & Project-Specific Review
-Standard OpenBIM issue packaging only; does not replace authorized design sign-off (`Art. 61 BayBO`). For project-specific early dossiers, see Tabernair UG's fixed-fee EUR 1,950 (net) 5-Day Independent Facade Pre-Screen: https://tabernair.com/services (synthetic Munich GK 5 sample dossier: https://framerusercontent.com/assets/F3aBQbcah42z5fdwzAqD8uKlv0.pdf).
+Standard buildingSMART BCF issue packaging only; does not replace authorized design sign-off (`Art. 61 BayBO`). For project-specific early dossiers, Tabernair UG (haftungsbeschränkt) offers Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via https://cal.com/martinstephen79/30min (service overview: https://www.tabernair.com/services).

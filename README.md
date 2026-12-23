@@ -1,10 +1,10 @@
 # eu-facade-skills
 
-Public-standards-only OpenBIM and European façade engineering screening skills for façade planners, architects, BIM coordinators, and BIPV module manufacturers.
+Public-standards-only buildingSMART and European façade engineering screening skills for façade planners, architects, BIM coordinators, and BIPV module manufacturers.
 
 Every script, template, and checklist in this repository is a 100% clean-room implementation built strictly from copyright-exempt European and German statutory texts (*amtliche Werke* under `§ 5 Abs. 1 UrhG`), open buildingSMART schemas (`IFC 4.3`, `IDS 1.0`, `BCF 2.1`), and textbook physical equations with user-supplied parameters. Zero proprietary hardware geometry, zero internal simulation models, and zero copied DIN/CEN standard tables are included.
 
-Compatible with **Cursor**, **Claude Code**, **OpenAI Codex**, **Gemini CLI**, **GitHub Copilot**, and **OpenCode** (standard `skills/<skill-name>/SKILL.md` layout with PEP 723 standalone Python scripts).
+Works with **Cursor**, **Claude Code**, **OpenAI Codex**, **Gemini CLI**, **GitHub Copilot**, and **OpenCode** (standard `skills/<skill-name>/SKILL.md` layout with PEP 723 standalone Python scripts).
 
 ---
 
@@ -12,7 +12,7 @@ Compatible with **Cursor**, **Claude Code**, **OpenAI Codex**, **Gemini CLI**, *
 
 | # | Skill | Script / Asset | Scope |
 |---|---|---|---|
-| 1 | [`ifc-facade-bay-extract`](skills/ifc-facade-bay-extract/SKILL.md) | `scripts/ifc_facade_extract.py` | Extracts exterior façade elements (`IfcWall`, `IfcCurtainWall`, `IfcPlate`), gross areas, cardinal orientations, storey elevations, and building height from `IFC 4.3` models via `ifcopenshell`. |
+| 1 | [`ifc-facade-bay-extract`](skills/ifc-facade-bay-extract/SKILL.md) | `scripts/ifc_facade_extract.py` | Extracts exterior façade elements (`IfcWall`, IFC facade assembly elements, `IfcPlate`), gross areas, cardinal orientations, storey elevations, and building height from `IFC 4.3` models via `ifcopenshell`. |
 | 2 | [`eu-facade-ids-check`](skills/eu-facade-ids-check/SKILL.md) | `templates/eu_facade_readiness.ids` + `scripts/run_ids_check.py` | Validates presence of façade fire-class, thermal transmittance (U-value), material, and EPD metadata fields against an XSD-valid buildingSMART `IDS 1.0` specification via `ifctester`. |
 | 3 | [`de-facade-code-checklist`](skills/de-facade-code-checklist/SKILL.md) | `scripts/de_code_checklist.py` | Statutory `MBO` / `BayBO` *Gebäudeklasse* 1 to 5 and *Hochhaus* triage from building height and gross floor area, plus `abZ` / `aBG` vs `ZiE` permitting pathway checklist. |
 | 4 | [`en1991-wind-zone-lookup`](skills/en1991-wind-zone-lookup/SKILL.md) | `scripts/wind_pressure_screen.py` | Deterministic Eurocode physical equation calculator (`q_p(z) = c_e(z) * 0.5 * rho * v_b^2`, `w_e = q_p(z) * c_pe`) accepting user-supplied parameters (`v_b0`, `c_dir`, `c_season`, `c_e_z`, `c_pe`). |
@@ -56,12 +56,12 @@ pytest -v
 
 ## Project-Specific Engineering Review
 
-These scripts cover deterministic, public-standard screening steps. When a live commercial or timber-hybrid project requires integrated project-specific engineering analysis across `DIN 18516-1` cavity fire screening, wind anchor loads, BIPV yield modelling, and EU documentation triage, Tabernair UG offers a fixed-fee **EUR 1,950 (net) 5-Day Independent Façade Pre-Screen**:
+These scripts cover deterministic, public-standard screening steps. When a live commercial or timber-hybrid project requires integrated project-specific engineering analysis across `DIN 18516-1` rear-ventilation gap fire screening, wind anchor loads, BIPV yield modelling, and EU documentation triage, Tabernair UG (haftungsbeschränkt) offers Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via https://cal.com/martinstephen79/30min:
 
-- **Service overview:** https://tabernair.com/services
-- **Synthetic Munich GK 5 sample dossier (PDF):** https://framerusercontent.com/assets/F3aBQbcah42z5fdwzAqD8uKlv0.pdf
+- **Service overview:** https://www.tabernair.com/services
+- **Scoping call:** https://cal.com/martinstephen79/30min
 
-Tabernair UG is developing a ventilated building-integrated PV façade system (rainscreen, vhF, DIN 18516-1) designed to accept certified PV modules from different manufacturers. Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
+Tabernair UG is developing a ventilated building-integrated PV façade system (ventilated rainscreen, DIN 18516-1) designed to accept certified PV modules from different manufacturers. Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
 
 ---
 
@@ -83,10 +83,10 @@ All source citations are tracked in [`SOURCES.md`](SOURCES.md) and in each skill
 
 ## Acknowledgements
 
-This repository is a 100% clean-room implementation. Editorial credit to Chuong Ho's open-source `chuongmep/bim-skills` repository as inspiration for the modular, agent-compatible BIM skill directory pattern.
+This repository is a 100% clean-room implementation. Editorial credit to Chuong Ho's open-source `chuongmep/bim-skills` repository as inspiration for the modular, agent BIM skill directory pattern.
 
 ---
 
 ## Corporate Imprint (`§ 35a GmbHG` / `§ 5 DDG`)
 
-Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen, Germany · Amtsgericht Fürth, HRB 22821 · Geschäftsführer: Martin Stephen · USt-IdNr.: DE479090841 · Contact: martin_stephen79@tabernair.com | +49 151 70062826 · Imprint: https://www.tabernair.com/impressum · Privacy: https://tabernair.com/privacy
+Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen, Germany · Amtsgericht Fürth, HRB 22821 · Geschäftsführer: Dr Martin Stephen · USt-IdNr.: DE479090841 · Contact: martin_stephen79@tabernair.com | +49 151 70062826 · Imprint: https://www.tabernair.com/impressum · Privacy: https://tabernair.com/privacy

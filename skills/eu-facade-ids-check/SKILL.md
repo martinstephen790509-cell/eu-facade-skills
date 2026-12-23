@@ -17,4 +17,4 @@ uv run skills/eu-facade-ids-check/scripts/run_ids_check.py \
 ```
 
 ## Boundary & Project-Specific Review
-Metadata presence audit only; does not issue fire ratings, material approvals, or code compliance sign-off (`Art. 61 BayBO`). For project-specific early dossiers, see Tabernair UG's fixed-fee EUR 1,950 (net) 5-Day Independent Facade Pre-Screen: https://tabernair.com/services (synthetic Munich GK 5 sample dossier: https://framerusercontent.com/assets/F3aBQbcah42z5fdwzAqD8uKlv0.pdf).
+Metadata presence audit only; does not issue fire ratings, material approvals, or code compliance sign-off (`Art. 61 BayBO`). For project-specific early dossiers, Tabernair UG (haftungsbeschränkt) offers Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via https://cal.com/martinstephen79/30min (service overview: https://www.tabernair.com/services).

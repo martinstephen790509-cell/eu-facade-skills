@@ -61,7 +61,7 @@ These scripts cover deterministic, public-standard screening steps. When a live 
 - **Service overview:** https://www.tabernair.com/services
 - **Scoping call:** https://cal.com/martinstephen79/30min
 
-Tabernair UG is developing a ventilated building-integrated PV façade system (ventilated rainscreen, DIN 18516-1) designed to accept certified PV modules from different manufacturers. Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
+Tabernair UG is developing a ventilated building-integrated PV façade system (ventilated rainscreen, DIN 18516-1) designed to accept certified PV modules from different manufacturers (IEC 61215 / IEC 61730). Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
 
 ---
 
@@ -75,7 +75,7 @@ All source citations are tracked in [`SOURCES.md`](SOURCES.md) and in each skill
 
 > **Engineering & Legal Notice:** All scripts, templates, and checklists in `eu-facade-skills` are informational screening tools built exclusively from public European standards and open schemas. They are provided "AS IS" under the MIT License without warranty of any kind. Outputs do not constitute a *Prüfzeugnis*, structural calculation (*Standsicherheitsnachweis*), fire-protection proof (*Brandschutznachweis*), or legal opinion. Under `Art. 61 BayBO` and equivalent German state building codes (*Landesbauordnungen*), formal design and building-authority submissions remain solely with the project's authorised designer (*Bauvorlageberechtigter*) and appointed checking engineers (*Prüfsachverständige*). Publication of this repository and any reference to Tabernair UG services are non-binding information and do not constitute a binding offer under `§ 145 BGB`.
 >
-> No Patent License: The MIT License applies solely to the copyright in the scripts, templates, and documentation in this repository. Nothing in this repository grants, by implication, estoppel, or otherwise, any license under any patent, patent application, or proprietary hardware right of Tabernair UG (haftungsbeschränkt) or its licensors.
+> No Patent License: The MIT License applies solely to the copyright in the scripts, templates, and documentation in this repository. Pending patent applications for Tabernair's façade system are personally owned by Dr Martin Stephen and exclusively licensed to Tabernair UG (haftungsbeschränkt). Nothing in this repository grants, by implication, estoppel, or otherwise, any license under any patent, patent application, or proprietary hardware right of Dr Martin Stephen or Tabernair UG (haftungsbeschränkt).
 >
 > To the extent governed by German law, liability is limited to intent (Vorsatz) and gross negligence (grobe Fahrlässigkeit) pursuant to §§ 521, 523, 524 BGB; mandatory statutory liability for injury to life, body, or health remains unaffected.
 

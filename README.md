@@ -61,7 +61,7 @@ These scripts cover deterministic, public-standard screening steps. When a live 
 - **Service overview:** https://www.tabernair.com/services
 - **Scoping call:** https://cal.com/martinstephen79/30min
 
-Tabernair UG is developing a ventilated building-integrated PV façade system (ventilated rainscreen, DIN 18516-1) designed to accept certified PV modules from different manufacturers (IEC 61215 / IEC 61730). Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
+Tabernair UG is developing a ventilated building-integrated PV façade system (ventilated rainscreen, DIN 18516-1) designed to accept IEC 61215 / IEC 61730-qualified PV modules from different manufacturers. Tabernair UG's own fire work is pre-test physics modelling ahead of planned accredited laboratory testing; no full-scale system has been built or tested yet, and no laboratory test results are claimed.
 
 ---
 
@@ -89,4 +89,4 @@ This repository is a 100% clean-room implementation. Editorial credit to Chuong 
 
 ## Corporate Imprint (`§ 35a GmbHG` / `§ 5 DDG`)
 
-Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen, Germany · Amtsgericht Fürth, HRB 22821 · Geschäftsführer: Dr Martin Stephen · USt-IdNr.: DE479090841 · Contact: martin_stephen79@tabernair.com | +49 151 70062826 · Imprint: https://www.tabernair.com/impressum · Privacy: https://tabernair.com/privacy
+Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen, Germany · Amtsgericht Fürth, HRB 22821 · Geschäftsführer: Martin Stephen · USt-IdNr.: DE479090841 · Contact: martin_stephen79@tabernair.com | +49 151 70062826 · Imprint: https://www.tabernair.com/impressum · Privacy: https://tabernair.com/privacy

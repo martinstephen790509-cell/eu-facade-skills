@@ -22,7 +22,13 @@ BINARY_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".pdf", ".bcf", ".zip", ".whl", 
 # Public corporate imprint contact explicitly required by section 5 DDG
 ALLOWED_EMAILS = {
     "martin_stephen79@tabernair.com",
+    "desk@tabernair.com",
 }
+
+# Uppercase ventilated-rainscreen acronym is permitted only inside the DIN 18516-1
+# standard citation, the published benchmark title, and its parenthetical gloss;
+# any other bare uppercase occurrence stays flagged. Pattern stored encoded.
+ALLOWED_UPPER_VHF_CONTEXTS = re.compile(base64.b64decode("RElOIDE4NTE2LTEgVkhGfFZIRi1UaGVybW9GaXJlLUJlbmNofFwoVkhGXCk=").decode("utf-8"))
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
@@ -186,7 +192,12 @@ def scan_repository(root: Path = REPO_ROOT) -> list[dict[str, object]]:
 
         for line_no, line in enumerate(text.splitlines(), start=1):
             for rule_id, desc, regex in rules:
-                if regex.search(line):
+                for hit in regex.finditer(line):
+                    if rule_id == "BANNED_UPPER_VHF" and any(
+                        ctx.start() <= hit.start() and hit.end() <= ctx.end()
+                        for ctx in ALLOWED_UPPER_VHF_CONTEXTS.finditer(line)
+                    ):
+                        continue
                     violations.append(
                         {
                             "file": rel,

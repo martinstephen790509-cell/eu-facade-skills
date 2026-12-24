@@ -90,3 +90,11 @@ This repository is a 100% clean-room implementation. Editorial credit to Chuong 
 ## Corporate Imprint (`§ 35a GmbHG` / `§ 5 DDG`)
 
 Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen, Germany · Amtsgericht Fürth, HRB 22821 · Geschäftsführer: Martin Stephen · USt-IdNr.: DE479090841 · Contact: martin_stephen79@tabernair.com | +49 151 70062826 · Imprint: https://www.tabernair.com/impressum · Privacy: https://tabernair.com/privacy
+
+---
+
+## Coupled Facade Physics (Flagship Technical Monograph Series)
+
+Open-access companion briefs, worked benchmark tables, and BibTeX citations for Dr Martin Stephen's technical monograph series *Coupled Facade Physics* (Tabernair UG (haftungsbeschränkt), Erlangen, Germany):
+
+- **Issue #1 (24 December 2026):** [The 100 cm²/m Trap: Why Europe's Fire-Barrier Rules Are Quietly Cooking Perovskite and Silicon BIPV Facades, and How Coupled Physics Fixes the 30-Year Balance Sheet](publications/coupled-facade-physics/issue-01-the-100-cm2m-trap.md) | [Canonical Publication on Substack](https://tabernair.substack.com/p/the-100-cmm-trap-why-europes-fire?utm_source=github&utm_medium=organic&utm_campaign=cfp_issue_01)

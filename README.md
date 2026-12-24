@@ -98,3 +98,18 @@ Tabernair UG (haftungsbeschränkt) · Möhrendorfer Straße 22a, 91056 Erlangen,
 Open-access companion briefs, worked benchmark tables, and BibTeX citations for Dr Martin Stephen's technical monograph series *Coupled Facade Physics* (Tabernair UG (haftungsbeschränkt), Erlangen, Germany):
 
 - **Issue #1 (24 December 2026):** [The 100 cm²/m Trap: Why Europe's Fire-Barrier Rules Are Quietly Cooking Perovskite and Silicon BIPV Facades, and How Coupled Physics Fixes the 30-Year Balance Sheet](publications/coupled-facade-physics/issue-01-the-100-cm2m-trap.md) | [Canonical Publication on Substack](https://tabernair.substack.com/p/the-100-cmm-trap-why-europes-fire?utm_source=github&utm_medium=organic&utm_campaign=cfp_issue_01)
+
+### Open Reproducibility Challenge #01 (90-Day Laboratory & Code-Committee Benchmark)
+
+A neutral, pre-competitive technical baseline inviting national laboratories, universities, and CEN/ISO committees to independently reproduce or test the Issue #1 100 cm²/m thermal-choking benchmark toward a unified European and global coupled fire-and-thermal facade testing framework:
+
+- **Challenge Brief & Rules:** [`challenges/open-reproducibility-challenge-01/README.md`](challenges/open-reproducibility-challenge-01/README.md)
+- **Zero-Dependency Verification Script:** [`challenges/open-reproducibility-challenge-01/verify_issue01_benchmark.py`](challenges/open-reproducibility-challenge-01/verify_issue01_benchmark.py)
+- **Public Verification Ledger:** [`challenges/open-reproducibility-challenge-01/VERIFICATION_LEDGER.md`](challenges/open-reproducibility-challenge-01/VERIFICATION_LEDGER.md)
+
+### Coupled Facade Physics 101 to 601 (University & Graduate Syllabus Hub)
+
+Open-access undergraduate, MSc, PhD, and professional engineering curriculum outlines and exam-grade problem sets (complete worked derivations and solution notebooks on [Substack](https://tabernair.substack.com/p/the-100-cmm-trap-why-europes-fire?utm_source=github&utm_medium=readme_syllabus&utm_campaign=cfp_courses); verified student/PhD academic access via `desk@tabernair.com` from a university email):
+
+- **Six-Module Syllabus Hub (CFP-101 to CFP-601):** [`courses/coupled-facade-physics-syllabus/README.md`](courses/coupled-facade-physics-syllabus/README.md)
+- **Module 01 Problem Set (The 100 cm²/m Trap):** [`courses/coupled-facade-physics-syllabus/MODULE_01_100CM2M_TRAP_PROBLEM_SET.md`](courses/coupled-facade-physics-syllabus/MODULE_01_100CM2M_TRAP_PROBLEM_SET.md)

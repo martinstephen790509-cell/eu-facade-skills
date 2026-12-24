@@ -12,6 +12,7 @@ If you discover a security vulnerability, dependency issue, or data-integrity de
 - **Subject line:** `Security report: eu-facade-skills`
 - **Acknowledgement target:** Within 2 business days (CET/CEST)
 - **Triage and resolution:** Confirmed vulnerabilities are patched on `main` with a changelog note and SHA-256 verification.
+- **Bug bounty:** No paid bug-bounty programme is offered at this time.
 - **Encryption:** No public PGP key is published for this repository at present. Please send reports by email to `desk@tabernair.com`; if your report is sensitive, say so in your first message and we will agree a secure channel for the details before you send them.
 
 Please include the affected file or script, the commit hash if known, the steps needed to reproduce the issue, and the impact you observed. Please give us a reasonable opportunity to fix the issue before disclosing it publicly.

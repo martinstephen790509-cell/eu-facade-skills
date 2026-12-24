@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use eu-facade-skills, please cite it as below."
+title: "eu-facade-skills: Public-Standards-Only buildingSMART and European Facade Screening Skills"
+abstract: "Open-source screening skills for facade planners, architects, BIM coordinators and BIPV module manufacturers: IFC 4.3 facade bay extraction, buildingSMART IDS 1.0 metadata readiness checks, BCF 2.1 issue export, EN 1991-1-4 wind pressure equations with user-supplied parameters, MBO and BayBO statutory triage, EU EPBD, CPR and CBAM documentation readiness, and pvlib vertical BIPV screening. Informational screening tools only; outputs are not a test certificate, structural calculation, fire-protection proof or legal opinion. Released under the MIT licence for code only; no patent licence is granted (underlying patent applications are owned personally by Dr Martin Stephen and exclusively licensed to Tabernair UG)."
+type: software
+authors:
+  - given-names: "Martin"
+    family-names: "Stephen"
+    orcid: "https://orcid.org/0009-0001-2059-9597"
+    affiliation: "Tabernair UG (haftungsbeschränkt), Erlangen, Germany"
+    email: "martin_stephen79@tabernair.com"
+    website: "https://www.tabernair.com"
+version: "0.1.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/martinstephen790509-cell/eu-facade-skills"
+url: "https://www.tabernair.com"
+keywords:
+  - BIPV
+  - ventilated rainscreen facade
+  - DIN 18516-1 VHF
+  - IFC 4.3
+  - buildingSMART IDS
+  - BCF
+  - EN 1991-1-4
+  - facade fire safety
+  - EPBD
+references:
+  - type: software
+    title: "VHF-ThermoFire-Bench v1.0: Open Nondimensional Verification Benchmark for Rear-Ventilated Rainscreen Photovoltaic (VHF) Facade Buoyancy, Stack Cooling, and Fire-Barrier Staging"
+    authors:
+      - given-names: "Martin"
+        family-names: "Stephen"
+        orcid: "https://orcid.org/0009-0001-2059-9597"
+    doi: "10.5281/zenodo.25583928"
+    year: 2026
+  - type: article
+    title: "Buoyancy-Driven Flame Spread and Fire-Barrier Staging in Ventilated Rainscreen Photovoltaic Facades Under MBO and EN 13501-1 Compliance Regimes"
+    authors:
+      - given-names: "Martin"
+        family-names: "Stephen"
+        orcid: "https://orcid.org/0009-0001-2059-9597"
+    doi: "10.5281/zenodo.25533252"
+    year: 2026
+  - type: report
+    title: "TABERNAIR-SPEC-2026 (Edition 1.0): Open BIPV Facade Tender Standard for Fire-Compartmentalised, Replaceable Ventilated Facades (DIN 18516-1 VHF)"
+    authors:
+      - given-names: "Martin"
+        family-names: "Stephen"
+        orcid: "https://orcid.org/0009-0001-2059-9597"
+    doi: "10.5281/zenodo.25580951"
+    year: 2026
